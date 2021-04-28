@@ -15,10 +15,13 @@ Welcome to the swiftui-tutorial wiki!
 * Swift
 * SwiftUI
 * Xcode
+* declarative programming language
 
 **-As we go-**
 
 * json file
 
-* state
+* state (annotation)
+* published (annotation)
 * binding
+* observable object
