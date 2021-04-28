@@ -1,19 +1,24 @@
 Welcome to the swiftui-tutorial wiki!
 
-Important terms:
+# Important terms:
 
--Before we start-
-struct
-var
-func
+**-Before we start-**
+* struct
+* var
+* func
 
-Preview
-View
-Model
-Resources
+* Preview
+* View
+* Model
+* Resources
 
-Swift
-SwiftUI
-Xcode
+* Swift
+* SwiftUI
+* Xcode
 
--As we go-
+**-As we go-**
+
+* json file
+
+* state
+* binding
